@@ -175,4 +175,4 @@ Ruros, MEGA GERSON, Gerson Speed Minecraft, Dash X, Game Fun Mega, Night Friends
 
 Ao relatar um problema, informe a versão **3.5**, o aplicativo **Rom ou Emu**, o sistema operacional, a etapa em que ocorreu e a mensagem exibida.
 
-Obrigado por acompanhar e apoiar o projeto!
+Obrigado por acompanhar e apoiar o projeto :)
