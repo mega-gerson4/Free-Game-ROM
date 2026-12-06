@@ -1,4 +1,4 @@
-<img src="https://github.com/mega-gerson4/Free-Game-ROM/blob/main/MEGA-Logo.png" alt="Logo vermelha — Trun Game Free Rom" width="110"> <img src="https://github.com/mega-gerson4/Free-Game-ROM/releases/download/v3.5/MEGA-2.png" alt="Logo azul — Trun Game Free Emu" width="110">
+<img src="https://github.com/mega-gerson4/Free-Game-ROM/blob/main/MEGA-Logo.png" alt="Logo vermelha — Trun Game Free Rom" width="110"> <img src="https://github.com/mega-gerson4/Free-Game-ROM/blob/main/MEGA-2.png" alt="Logo azul — Trun Game Free Emu" width="110">
 
 # Free Game ROM
 
